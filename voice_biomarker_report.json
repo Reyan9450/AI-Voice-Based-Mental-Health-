@@ -1,0 +1,16 @@
+{
+  "dominant_emotion_label": "calm",
+  "emotion_confidence": 0.14,
+  "avg_pitch": 1747.924560546875,
+  "energy_mean": 0.012790522538125515,
+  "zcr_mean": 0.16318803409181876,
+  "pause_ratio": 0.5524419535628503,
+  "pitch_variability": 1131.5010986328125,
+  "energy_variability": 0.01793145015835762,
+  "emotion_variability_index": 0.6,
+  "sentiment_polarity": 0.293,
+  "sentiment_subjectivity": 0.514,
+  "self_reference_count": 23,
+  "absolutist_word_count": 0,
+  "sentence_length_variability": 4.99
+}

@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audio outputs
+*.wav
+*.mp3
+
+# Model cache
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# OS files
+.DS_Store
+Thumbs.db

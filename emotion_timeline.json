@@ -1,0 +1,242 @@
+[
+  {
+    "start_sec": 0.0,
+    "end_sec": 5.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 5.0,
+    "end_sec": 10.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 10.0,
+    "end_sec": 15.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 15.0,
+    "end_sec": 20.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 20.0,
+    "end_sec": 25.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 25.0,
+    "end_sec": 30.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 30.0,
+    "end_sec": 35.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 35.0,
+    "end_sec": 40.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 40.0,
+    "end_sec": 45.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 45.0,
+    "end_sec": 50.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 50.0,
+    "end_sec": 55.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 55.0,
+    "end_sec": 60.0,
+    "emotion": "fearful",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 60.0,
+    "end_sec": 65.0,
+    "emotion": "surprised",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 65.0,
+    "end_sec": 70.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 70.0,
+    "end_sec": 75.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 75.0,
+    "end_sec": 80.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 80.0,
+    "end_sec": 85.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 85.0,
+    "end_sec": 90.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 90.0,
+    "end_sec": 95.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 95.0,
+    "end_sec": 100.0,
+    "emotion": "calm",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 100.0,
+    "end_sec": 105.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 105.0,
+    "end_sec": 110.0,
+    "emotion": "happy",
+    "confidence": 0.14
+  },
+  {
+    "start_sec": 110.0,
+    "end_sec": 115.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 115.0,
+    "end_sec": 120.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 120.0,
+    "end_sec": 125.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 125.0,
+    "end_sec": 130.0,
+    "emotion": "happy",
+    "confidence": 0.14
+  },
+  {
+    "start_sec": 130.0,
+    "end_sec": 135.0,
+    "emotion": "sad",
+    "confidence": 0.14
+  },
+  {
+    "start_sec": 135.0,
+    "end_sec": 140.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 140.0,
+    "end_sec": 145.0,
+    "emotion": "sad",
+    "confidence": 0.14
+  },
+  {
+    "start_sec": 145.0,
+    "end_sec": 150.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 150.0,
+    "end_sec": 155.0,
+    "emotion": "sad",
+    "confidence": 0.14
+  },
+  {
+    "start_sec": 155.0,
+    "end_sec": 160.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 160.0,
+    "end_sec": 165.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 165.0,
+    "end_sec": 170.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 170.0,
+    "end_sec": 175.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 175.0,
+    "end_sec": 180.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 180.0,
+    "end_sec": 185.0,
+    "emotion": "angry",
+    "confidence": 0.14
+  },
+  {
+    "start_sec": 185.0,
+    "end_sec": 190.0,
+    "emotion": "angry",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 190.0,
+    "end_sec": 195.0,
+    "emotion": "happy",
+    "confidence": 0.13
+  },
+  {
+    "start_sec": 195.0,
+    "end_sec": 200.0,
+    "emotion": "sad",
+    "confidence": 0.13
+  }
+]
